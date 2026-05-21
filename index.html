@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cut & Shave Studio | Premium Salon Architecture</title>
+    <!-- Tailwind CSS CDN for quick UI styling injection -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .site-page { display: none; }
+        .site-page.active { display: block; }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-800 font-sans flex flex-col min-h-screen">
+
+    <!-- TOP HEADER / BRAND NAVIGATION -->
+    <header class="bg-zinc-950 text-white shadow-xl sticky top-0 z-50 border-b border-zinc-800">
+        <div class="container mx-auto px-4 py-4 flex flex-col xl:flex-row justify-between items-center">
+            <div class="flex items-center space-x-2 cursor-pointer" onclick="navigateTo('home')">
+                <span class="text-2xl font-serif tracking-widest font-bold uppercase text-amber-500">💈 THE CUT & SHAVE</span>
+            </div>
+            <nav class="flex flex-wrap justify-center space-x-1 md:space-x-3 mt-4 xl:mt-0 text-sm font-semibold tracking-wider uppercase">
+                <button onclick="navigateTo('home')" class="px-3 py-2 rounded text-zinc-300 hover:text-amber-400 transition">Home</button>
+                <button onclick="navigateTo('services')" class="px-3 py-2 rounded text-zinc-300 hover:text-amber-400 transition">Services</button>
+                <button onclick="navigateTo('gallery')" class="px-3 py-2 rounded text-zinc-300 hover:text-amber-400 transition">Gallery</button>
+                <button onclick="navigateTo('offers')" class="px-3 py-2 rounded text-zinc-300 hover:text-amber-400 transition">Offers</button>
+                <button onclick="navigateTo('about')" class="px-3 py-2 rounded text-zinc-300 hover:text-amber-400 transition">About</button>
+                <button onclick="navigateTo('contact')" class="px-3 py-2 rounded text-zinc-300 hover:text-amber-400 transition">Contact</button>
+                <button onclick="navigateTo('booking')" class="bg-amber-500 text-zinc-950 px-5 py-2 rounded-md font-bold hover:bg-amber-400 transition shadow ml-2">Book Now</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENT FRAMEWORK VIEWPORTS -->
+    <main class="flex-grow container mx-auto px-4 py-8">
+
+        <!-- 1. HOME VIEWPORT -->
+        <section id="page-home" class="site-page active space-y-12">
+            <!-- Hero Section Grid -->
+            <div class="bg-gradient-to-r from-zinc-900 to-zinc-950 rounded-2xl p-8 md:p-16 text-white shadow-2xl border border-zinc-800 flex flex-col lg:flex-row items-center justify-between gap-8">
+                <div class="space-y-6 max-w-xl">
+                    <span class="text-amber-500 font-bold tracking-widest uppercase text-sm block">Established 2018 &bull; Premium Grooming</span>
+                    <h1 class="text-4xl md:text-5xl font-serif font-bold uppercase tracking-tight leading-tight">Precision Cuts. Traditional Hot Shaves.</h1>
+                    <p class="text-zinc-400 leading-relaxed">Welcome to the ultimate neighborhood grooming lounge. We combine classic old-school barber techniques with elite contemporary styling trends to keep your presentation clean and modern.</p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <button onclick="navigateTo('booking')" class="bg-amber-500 hover:bg-amber-600 text-zinc-950 font-bold px-6 py-3 rounded-xl transition shadow-lg">Quick Appointment Booking</button>
+                        <button onclick="navigateTo('services')" class="border border-zinc-700 hover:border-amber-400 text-white font-bold px-6 py-3 rounded-xl transition">Explore Menu</button>
+                    </div>
+                </div>
+                <!-- Interactive Operational Preview Card -->
+                <div class="bg-zinc-900 p-6 rounded-xl border border-zinc-800 shadow-md w-full lg:w-80 text-sm space-y-4">
+                    <h3 class="font-serif font-bold text-lg text-amber-500 border-b border-zinc-800 pb-2">Operational Status</h3>
+                    <div class="flex justify-between"><span>Mon - Sat:</span><strong class="text-zinc-300">9:00 AM - 8:00 PM</strong></div>
+                    <div class="flex justify-between"><span>Sunday:</span><strong class="text-zinc-500">Closed for Maintenance</strong></div>
+                    <div class="p-3 bg-zinc-950 rounded text-center border border-emerald-900/40 text-emerald-400 font-medium">🟢 Barber chairs available right now</div>
+                </div>
+            </div>
+
+            <!-- Core Content Highlights -->
+            <div class="space-y-6">
+                <div class="text-center max-w-md mx-auto">
+                    <h2 class="text-3xl font-serif font-bold text-zinc-900">Elite Barbering Services</h2>
+                    <p class="text-zinc-500 text-sm">Engineered options engineered for the refined individual</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-xl border border-zinc-200 shadow-sm space-y-3">
+                        <div class="text-3xl">✂️</div>
+                        <h3 class="text-xl font-bold text-zinc-900">Signature Haircut</h3>
+                        <p class="text-zinc-600 text-sm">Full-service scissor and clipper refinement shaped completely to individual personal dynamic structure parameters.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl border border-zinc-200 shadow-sm space-y-3">
+                        <div class="text-3xl">🪒</div>
+                        <h3 class="text-xl font-bold text-zinc-900">Beard Grooming & Lineup</h3>
+                        <p class="text-zinc-600 text-sm">Straight razor framing, precision texturing lines, premium beard oil conditioning, and hot aromatic towel wash.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl border border-zinc-200 shadow-sm space-y-3">
+                        <div class="text-3xl">💆‍♂️</div>
+                        <h3 class="text-xl font-bold text-zinc-900">Premium Charcoal Facial</h3>
+                        <p class="text-zinc-600 text-sm">Deep tissue epidermal scrubbing execution designed to strip dirt and oil particles, leaving fresh clean layer tones.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. SERVICES MENU VIEWPORT -->
+        <section id="page-services" class="site-page space-y-6">
+            <div class="border-b border-zinc-200 pb-4 text-center md:text-left">
+                <h2 class="text-3xl font-serif font-bold text-zinc-900">Grooming & Menu Specifications</h2>
+                <p class="text-zinc-500 text-sm">Transparent structural pricing configurations for individual options</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Hair and Trim Array -->
+                <div class="bg-white p-6 rounded-xl border border-zinc-200 shadow-sm space-y-4">
+                    <h3 class="text-xl font-serif font-bold text-amber-600 border-b pb-2">Haircuts & Structural Razor Cuts</h3>
+                    <div class="divide-y divide-zinc-100">
+                        <div class="py-3 flex justify-between items-center"><div><strong>Executive Scissor Trim</strong><p class="text-xs text-zinc-500">Premium shampoo conditioning and razor balance finish</p></div><span class="font-bold text-zinc-900">$45.00</span></div>
+                        <div class="py-3 flex justify-between items-center"><div><strong>Classic Buzz & Clipper Fade</strong><p class="text-xs text-zinc-500">Clean geometric tapering using professional dynamic guards</p></div><span class="font-bold text-zinc-900">$35.00</span></div>
+                        <div class="py-3 flex justify-between items-center"><div><strong>Beard Framing & Hot Towel Treatment</strong><p class="text-xs text-zinc-500">Straight edge razor alignment and oil infusion moisturizing</p></div><span class="font-bold text-zinc-900">$30.00</span></div>
+                    </div>
+                </div>
+                <!-- Treatments and Skin Layout -->
+                <div class="bg-white p-6 rounded-xl border border-zinc-200 shadow-sm space-y-4">
+                    <h3 class="text-xl font-serif font-bold text-amber-600 border-b pb-2">Facials, Texturing & Coloring Options</h3>
+                    <div class="divide-y divide-zinc-100">
+                        <div class="py-3 flex justify-between items-center"><div><strong>Deep Cleansing Charcoal Facial</strong><p class="text-xs text-zinc-500">Pore detoxification matrix and cold pack balancing</p></div><span class="font-bold text-zinc-900">$40.00</span></div>
+                        <div class="py-3 flex justify-between items-center"><div><strong>Premium Hair Color & Tone Integration</strong><p class="text-xs text-zinc-500">Grey camouflage balance blends using safe organic dyes</p></div><span class="font-bold text-zinc-900">$65.00</span></div>
+                        <div class="py-3 flex justify-between items-center"><div><strong>Elite Head Shave Treatment</strong><p class="text-xs text-zinc-500">Full scalp straight razor exfoliation using heavy creams</p></div><span class="font-bold text-zinc-900">$35.00</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center pt-4">
+                <button onclick="navigateTo('booking')" class="bg-zinc-950 text-white font-bold px-8 py-3 rounded-xl hover:bg-zinc-800 transition">Proceed to Booking Screen</button>
+            </div>
+        </section>
+
+        <!-- 3. MAIN APPOINTMENT BOOKING PAGE -->
+        <section id="page-booking" class="site-page max-w-2xl mx-auto bg-white p-6 md:p-8 rounded-xl shadow-md border border-zinc-200 space-y-6">
+            <div class="text-center">
+                <h2 class="text-3xl font-serif font-bold text-zinc-900">Secure Your Appointment Time</h2>
+                <p class="text-zinc-500 text-sm">Select options and complete verification tracking rules instantly</p>
+            </div>
+            
+            <form onsubmit="processBookingForm(event)" class="space-y-4 text-sm">
+                <div>
+                    <label class="block font-semibold mb-1 text-zinc-700">Select Targeted Grooming Service</label>
+                    <select id="book-service" required class="w-full border border-zinc-300 p-2.5 rounded focus:outline-amber-500 font-medium bg-zinc-50">
+                        <option value="Executive Scissor Trim - $45">Executive Scissor Trim ($45.00)</option>
+                        <option value="Classic Buzz & Clipper Fade - $35">Classic Buzz & Clipper Fade ($35.00)</option>
+                        <option value="Beard Framing & Hot Towel - $30">Beard Framing & Hot Towel ($30.00)</option>
+                        <option value="Deep Cleansing Charcoal Facial - $40">Deep Cleansing Charcoal Facial ($40.00)</option>
+                        <option value="Master Combo Special - $60">Master Combo Special ($60.00)</option>
+                    </select>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block font-semibold mb-1 text-zinc-700">Appointment Date</label>
+                        <input type="date" id="book-date" required class="w-full border border-zinc-300 p-2.5 rounded focus:outline-amber-500 bg-zinc-50">
+                    </div>
+                    <div>
+                        <label class="block font-semibold mb-1 text-zinc-700">Preferred Available Slot</label>
+                        <select id="book-time" required class="w-full border border-zinc-300 p-2.5 rounded focus:outline-amber-500 bg-zinc-50">
+                            <option>09:30 AM (Morning Entry)</option>
+                            <option>11:00 AM</option>
+                            <option>01:30 PM (Midday Entry)</option>
+                            <option>03:00 PM</option>
+                            <option>05:30 PM (Evening Entry)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="border-t border-zinc-100 pt-4 grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block font-semibold mb-1 text-zinc-700">First & Last Name</label>
+                        <input type="text" placeholder="John Doe" required class="w-full border border-zinc-300 p-2.5 rounded focus:outline-amber-500">
+                    </div>
+                    <div>
+                        <label class="block font-semibold mb-1 text-zinc-700">Contact Number</label>
+                        <input type="tel" placeholder="(555) 000-0000" required class="w-full border border-zinc-300 p-2.5 rounded focus:outline-amber-500">
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-zinc-950 font-bold py-3 rounded-xl text-base shadow transition">Submit Appointment Request Matrix</button>
+            </form>
+        </section>
+
+        <!-- 4. GALLERY VIEWPORT -->
+        <section id="page-gallery" class="site-page space-y-6">
+            <div class="text-center max-w-md mx-auto">
+                <h2 class="text-3xl font-serif font-bold text-zinc-900">Studio Lookbook</h2>
+                <p class="text-zinc-500 text-sm">Visualizing before/after adjustments and interior studio design layouts</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Mock Image Grid Cards -->
+                <div class="bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden shadow-sm text-white relative group">
+                    <div class="h-64 bg-zinc-800 flex items-center justify-center text-5xl">💇‍♂️</div>
+                    <div class="p-4 bg-zinc-950"><h4 class="font-bold">Textured Skin Fade Look</h4><p class="text-xs text-zinc-400">Precision clippers + top line matte texturing cream styling</p></div>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden shadow-sm text-white relative group">
+                    <div class="h-64 bg-zinc-700 flex items-center justify-center text-5xl">🧔</div>
+                    <div class="p-4 bg-zinc-950"><h4 class="font-bold">Beard Sculpting Before/After</h4><p class="text-xs text-zinc-400">Straight edge razor contouring with organic balancing wash treatments</p></div>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-xl overflow-hidden shadow-sm text-white relative group">
+                    <div class="h-64 bg-zinc-800 flex items-center justify-center text-5xl">🛋️</div>
+                    <div class="p-4 bg-zinc-950"><h4 class="font-bold">Modern Lounge Environment</h4><p class="text-xs text-zinc-400">Custom leather barber chairs alongside automated workflow structures</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. OFFERS / PACKAGES VIEWPORT -->
+        <section id="page-offers" class="site-page space-y-6">
+            <div class="text-center max-w-md mx-auto">
+                <h2 class="text-3xl font-serif font-bold text-zinc-900">Seasonal Packages & Combo Deals</h2>
+                <p class="text-zinc-500 text-sm">Maximize execution value metrics with targeted bundle plans</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Promo Deal 1 -->
+                <div class="bg-gradient-to-br from-amber-50 to-amber-100 p-6 rounded-xl border border-amber-200 shadow-sm flex flex-col justify-between space-y-4">
+                    <div>
+                        <span class="bg-amber-600 text-white text-[10px] uppercase font-bold tracking-widest px-2.5 py-1 rounded">Best Seller Bundle</span>
+                        <h3 class="text-2xl font-serif font-bold text-zinc-950 mt-2">The Master Grooming Combo</h3>
+                        <p class="text-sm text-zinc-700 mt-2">Combines our Signature Executive Cut + Razor Edge Beard Contouring Trim + Deep hot towel wash cycle.</p>
+                    </div>
+                    <div class="flex justify-between items-baseline border-t border-amber-200 pt-4">
+                        <div><span class="text-zinc-400 line-through text-sm">$75.00</span> <strong class="text-2xl text-zinc-900 font-black">$60.00</strong></div>
+                        <button onclick="selectPackageAndBook('Master Combo Special - $60')" class="bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-bold px-4 py-2 rounded shadow">Apply Combo Ticket</button>
+                    </div>
+                </div>
+                <!-- Promo Deal 2 -->
+                <div class="bg-gradient-to-br from-zinc-900 to-zinc-950 p-6 rounded-xl border border-zinc-800 shadow-sm flex flex-col justify-between space-y-4 text-white">
+                    <div>
+                        <span class="bg-amber-500 text-zinc-950 text-[10px] uppercase font-bold tracking-widest px-2.5 py-1 rounded">VIP Tier</span>
+                        <h3 class="text-2xl font-serif font-bold text-amber-400 mt-2">The Absolute King Protocol</h3>
+                        <p class="text-sm text-zinc-400 mt-2">Complete aesthetic optimization: Signature Cut, Complete Hot Shave, Charcoal Facial Matrix and dynamic structural hair coloring wash.</p>
+                    </div>
+                    <div class="flex justify-between items-baseline border-t border-zinc-800 pt-4">
+                        <div><span class="text-zinc-500 line-through text-sm">$180.00</span> <strong class="text-2xl text-amber-400 font-black">$135.00</strong></div>
+                        <button onclick="selectPackageAndBook('Master Combo Special - $60')" class="bg-amber-500 hover:bg-amber-400 text-zinc-950 text-xs font-bold px-4 py-2 rounded shadow">Apply Combo Ticket</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. ABOUT THE SALON VIEWPORT -->
+        <section id="page-about" class="site-page max-w-3xl mx-auto bg-white p-6 md:p-8 rounded-xl shadow border border-zinc-200 space-y-6">
+            <h2 class="text-3xl font-serif font-bold text-zinc-900 border-b pb-2">The Studio Narrative</h2>
+            <div class="space-y-4 text-zinc-600 leading-relaxed text-sm">
+                <p>Founded on the simple principle that premium grooming standards shouldn't feel over-complicated or mass-produced, <strong>The Cut & Shave Studio</strong> delivers top-tier structural execution models inside a refined lounge space environment.</p>
+                <p>Our team of master barbers possess individual combined historical trade expertise exceeding 25+ calendar tracking periods. We maintain clean tool asset protocols, source exceptional certified topical grooming creams, and view every individual fade assignment as an architectural art form.</p>
+            </div>
+        </section>
+
+        <!-- 7. CONTACT & MAP GEOMETRIC MATRIX VIEWPORT -->
+        <section id="page-contact" class="site-page max-w-4xl mx-auto bg-white rounded-xl shadow border border-zinc-200 overflow-hidden grid md:grid-cols-2">
+            <!-- Information Grid -->
+            <div class="p-6 md:p-8 bg-zinc-950 text-white space-y-6 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <h2 class="text-3xl font-serif font-bold text-amber-400">Connect With Our Team</h2>
+                    <p class="text-zinc-400 text-sm">Walk-ins are welcomed conditionally based on live queue volume parameters, though digital pre-booking schedules maintain operational priority.</p>
+                </div>
+                <div class="space-y-3 text-sm">
+                    <p><strong>📍 Studio Address:</strong> 742 Barber Boulevard, Suite 10, Metro District</p>
+                    <p><strong>📞 Phone / WhatsApp Hook:</strong> +1 (555) 892-3456</p>
+                    <p><strong>📧 Enterprise Mail Inbox:</strong> appointments@cutandshavestudio.com</p>
+                </div>
+            </div>
+            <!-- Live Contact Form Input -->
+            <div class="p-6 md:p-8 space-y-4">
+                <h3 class="text-xl font-serif font-bold text-zinc-900">Direct Inquiries</h3>
+                <form onsubmit="event.preventDefault(); alert('Message logged successfully! Support staff handles feedback cycles sequentially.'); this.reset();" class="space-y-3 text-xs">
+                    <div>
+                        <label class="block font-bold text-zinc-700 mb-1">Your Email</label>
+                        <input type="email" required class="w-full border border-zinc-300 p-2 rounded focus:outline-amber-500">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-zinc-700 mb-1">Inquiry Body Message</label>
+                        <textarea rows="4" required class="w-full border border-zinc-300 p-2 rounded focus:outline-amber-500" placeholder="Type structural question parameters here..."></textarea>
+                    </div>
+                    <button type="submit" class="bg-zinc-950 hover:bg-zinc-800 text-white font-bold px-4 py-2 rounded shadow transition">Send Notes</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MASTER FOOTER FRAMEWORK -->
+    <footer class="bg-zinc-950 text-zinc-500 text-xs py-6 border-t border-zinc-800 mt-auto">
+        <div class="container mx-auto px-4 text-center space-y-1">
+            <p>&copy; 2026 The Cut & Shave Barber Studio. Classroom Portfolio Submission Protocol.</p>
+            <p class="text-zinc-700">Compiled using core HTML5 document specifications, dynamic element state variables and embedded layout hooks.</p>
+        </div>
+    </footer>
+
+    <!-- VIEW CONTROL SYSTEM LOGIC ENGINE (JAVASCRIPT) -->
+    <script>
+        // Single Page navigation pipeline logic
+        function navigateTo(targetPageId) {
+            // Drop visibility state flags on current layout vectors
+            document.querySelectorAll('.site-page').forEach(page => {
+                page.classList.remove('active');
+            });
+
+            // Activate chosen target section visibility
+            const activeTargetNode = document.getElementById('page-' + targetPageId);
+            if (activeTargetNode) {
+                activeTargetNode.classList.add('active');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        // Bridge programmatic package selector buttons directly into the booking page dropdown parameters
+        function selectPackageAndBook(packageSelectorValueString) {
+            const dropdownNode = document.getElementById('book-service');
+            if (dropdownNode) {
+                dropdownNode.value = packageSelectorValueString;
+            }
+            navigateTo('booking');
+        }
+
+        // Handle structural appointment receipt confirmation sequences cleanly
+        function processBookingForm(formEventData) {
+            formEventData.preventDefault();
+            
+            const targetedSelection = document.getElementById('book-service').value;
+            const targetDate = document.getElementById('book-date').value;
+            const targetTime = document.getElementById('book-time').value;
+
+            alert(`🎉 Success!\n\nYour appointment reservation request for [ ${targetedSelection} ] on ${targetDate} at ${targetTime} has been saved in the system queue.`);
+            formEventData.target.reset();
+            navigateTo('home');
+        }
+    </script>
+</body>
+</html>
